@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Lab3</string>
+    <string name="iveskite_vard_ir_pavard">Iveskite vardą ir pavardę</string>
+    <string name="pavadinimas">Pavadinimas</string>
+    <string name="pasirinkite_i_s_ra_o_padalin">Pasirinkite iš sąrašo padalinį</string>
+    <string name="padalinys">Padalinys:</string>
+    <string name="sud_tingumas">Sudėtingumas:</string>
+    <string name="laikas">Laikas:</string>
+    <string name="data">Data:</string>
+    <string name="pasirinkite_miest">Pasirinkite miestą</string>
+    <string name="registruoti">Registruoti</string>
+    <string name="saugoti">SAUGOTI</string>
+
+    <string-array name="padaliniai_array">
+        <item>Mechanikos fakultetas</item>
+        <item>Elektros ir elektronikos fakultetas</item>
+        <item>Informatikos fakultetas</item>
+        <item>Statybos ir architektūros fakultetas</item>
+        <item>Cheminės technologijos fakultetas</item>
+        <item>Ekonomikos ir verslo fakultetas</item>
+        <item>Matematikos ir gamtos mokslų fakultetas</item>
+    </string-array>
+
+    <string-array name="miestai_array">
+        <item>Akmenė</item>
+        <item>Vilnius</item>
+        <item>Kaunas</item>
+        <item>Klaipėda</item>
+        <item>Šiauliai</item>
+        <item>Panevėžys</item>
+    </string-array>
+</resources>
